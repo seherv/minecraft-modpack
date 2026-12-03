@@ -451,8 +451,8 @@ hash = "7598e34b11fc04bc927c3e64e12561bc410c23f93d6011e4316ab5801c57a95b"
 metafile = true
 
 [[files]]
-file = "mods/mts-official-pack-1-21-1-v29-pruned.pw.toml"
-hash = "f97132ff722f2e471fcc564044417761a8a760994ae7755ef4fae20f8d13d5f0"
+file = "mods/mts-official-pack-1-21-1-v29-pruned-f4d6f351.pw.toml"
+hash = "ae6f1d57d5c63177475836f3e1f182612e03ca7e6c1b38750bd812f0b852a34c"
 metafile = true
 
 [[files]]
@@ -558,6 +558,11 @@ metafile = true
 [[files]]
 file = "mods/security-craft.pw.toml"
 hash = "98ac007465eca5728fdcfda196966022ea8ca288e631b631861b5208b9a94562"
+metafile = true
+
+[[files]]
+file = "mods/senales-1-21-1-0-1-0-neoforge-547233a5.pw.toml"
+hash = "d4ffd1478ad0a2fa2ea8b0104c9d672029605129a4a6cadae5bb4cbb00a5ca3b"
 metafile = true
 
 [[files]]
