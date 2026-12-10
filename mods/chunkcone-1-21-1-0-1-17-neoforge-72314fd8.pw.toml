@@ -1,0 +1,8 @@
+name = "ChunkCone-1.21.1-0.1.17-neoforge-72314fd8"
+filename = "ChunkCone-1.21.1-0.1.17-neoforge-72314fd8.jar"
+side = "both"
+
+[download]
+url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/ChunkCone-1.21.1-0.1.17-neoforge-72314fd8.jar"
+hash-format = "sha256"
+hash = "72314fd8d634f01b1cabff63490bc8361e8fb9fe2f76a925edd8ac77aed6ddba"
