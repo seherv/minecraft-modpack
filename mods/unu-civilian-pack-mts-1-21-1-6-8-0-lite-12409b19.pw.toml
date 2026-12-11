@@ -1,0 +1,8 @@
+name = "UNU.Civilian.Pack.MTS.1.21.1-6.8.0.lite-12409b19"
+filename = "UNU.Civilian.Pack.MTS.1.21.1-6.8.0.lite-12409b19.jar"
+side = "both"
+
+[download]
+url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/UNU.Civilian.Pack.MTS.1.21.1-6.8.0.lite-12409b19.jar"
+hash-format = "sha256"
+hash = "12409b1970c8708d2939f968d7cbbea9279b9a0c5dc044e3a3f505ca5b7db490"
