@@ -66,8 +66,8 @@ hash = "14f862ceab11545e0a446df8c91c95ae7434ca4975db1357ad2001b6ec321e45"
 metafile = true
 
 [[files]]
-file = "mods/cgm-neoforge-1-21-1-1-4-77-neoforge.pw.toml"
-hash = "61f3d70391217cf6811d1b2730c25aeb2026746f0373834b43e8a2947a8014aa"
+file = "mods/cgm-neoforge-1-21-1-1-4-78-neoforge-75689fc5.pw.toml"
+hash = "1e5bf15cf8baecf99d7e53d9ba0f349826a5672f5d9b2964cce78fbbf3903673"
 metafile = true
 
 [[files]]
