@@ -66,8 +66,8 @@ hash = "14f862ceab11545e0a446df8c91c95ae7434ca4975db1357ad2001b6ec321e45"
 metafile = true
 
 [[files]]
-file = "mods/cgm-neoforge-1-21-1-1-4-78-neoforge-75689fc5.pw.toml"
-hash = "1e5bf15cf8baecf99d7e53d9ba0f349826a5672f5d9b2964cce78fbbf3903673"
+file = "mods/cgm-neoforge-1-21-1-1-4-80-neoforge-0f148faf.pw.toml"
+hash = "262afa993077464ae5d31fd5de2bfdb6c782af23d769cb0fcf47ff2eb7418809"
 metafile = true
 
 [[files]]
@@ -326,8 +326,8 @@ hash = "07a4d9588657fac6dc29dcff897ae484f90d1147859382053acd6d18eb662d65"
 metafile = true
 
 [[files]]
-file = "mods/ivextras-1-21-1-0-2-5-neoforge-d083e9b4.pw.toml"
-hash = "7b5154635de242e96bd4f5d55a60ae0e591fa1875425b147e2f5968e60495ebb"
+file = "mods/ivextras-1-21-1-0-3-0-neoforge-8375d161.pw.toml"
+hash = "5a65f661d03d750893b15011d57f8371ecae9ec8060d9eb0bb658aa06973630e"
 metafile = true
 
 [[files]]
