@@ -86,8 +86,8 @@ hash = "55bca8c3d631e8c7801081d6d2b00c23cb59a3c17bc7c6b03032aef421ab2c6c"
 metafile = true
 
 [[files]]
-file = "mods/chunkcone-1-21-1-0-1-17-neoforge-72314fd8.pw.toml"
-hash = "d6b6b15fa8aad4795981b25c0eb8e270a1aac921b89b28bda8e77069867969b0"
+file = "mods/chunkcone-1-21-1-0-1-18-neoforge-b339e9c5.pw.toml"
+hash = "9c51f382bfa12c1643941f037b04f43b9a474891244ad1d73b60ce907e17d355"
 metafile = true
 
 [[files]]
