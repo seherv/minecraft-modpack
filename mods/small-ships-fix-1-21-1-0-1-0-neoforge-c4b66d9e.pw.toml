@@ -1,0 +1,8 @@
+name = "Small-Ships-Fix-1.21.1-0.1.0-neoforge-c4b66d9e"
+filename = "Small-Ships-Fix-1.21.1-0.1.0-neoforge-c4b66d9e.jar"
+side = "both"
+
+[download]
+url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/Small-Ships-Fix-1.21.1-0.1.0-neoforge-c4b66d9e.jar"
+hash-format = "sha256"
+hash = "c4b66d9ee1f35a20c9e397425e0dcd1f6ebc6ed6e6f8a16a65ecc366c273193b"
