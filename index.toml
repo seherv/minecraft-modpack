@@ -576,6 +576,11 @@ hash = "835b4fdb69629ddb83e5ee8d19c873fec0e2e41a90a9907c083dae9d7d8a66b6"
 metafile = true
 
 [[files]]
+file = "mods/small-ships-fix-1-21-1-0-1-0-neoforge-c4b66d9e.pw.toml"
+hash = "afff6fe738a8f13c5ad01b50ee3ad4a4e1953c82fe32e0cc429a95acee1217be"
+metafile = true
+
+[[files]]
 file = "mods/small-ships.pw.toml"
 hash = "921d02a072ec9644b1557eece1a090f0be59fae479e652b1ba9c5cd16afba8f7"
 metafile = true
