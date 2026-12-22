@@ -66,8 +66,8 @@ hash = "14f862ceab11545e0a446df8c91c95ae7434ca4975db1357ad2001b6ec321e45"
 metafile = true
 
 [[files]]
-file = "mods/cgm-neoforge-1-21-1-1-4-81-neoforge-b580d2f1.pw.toml"
-hash = "da0adb01c99a1232e97ce793cfdb50102b00b8845069d490a18e11b6ebea2ad3"
+file = "mods/cgm-neoforge-1-21-1-1-4-82-neoforge-d6118b4d.pw.toml"
+hash = "e5ecd3d079ad6df431ac6d5777dcb1a0b9861f7565fd148730229687bf5f479e"
 metafile = true
 
 [[files]]
@@ -126,8 +126,8 @@ hash = "01da292df7176f26fece73fe7d49d2e2faa7ee25f88d4764613ddef9c77c11f7"
 metafile = true
 
 [[files]]
-file = "mods/cope-1-21-1-0-1-149-neoforge-6dad9228.pw.toml"
-hash = "5780b086e3efb9dae6a8efd5f10d70ac7b838683956e8c45e90423c26f664552"
+file = "mods/cope-1-21-1-0-1-150-neoforge-9d3a9b2a.pw.toml"
+hash = "341eb68168f641085114687927365584b78903968aaeb0d0ef3f72b26629d9ef"
 metafile = true
 
 [[files]]
@@ -488,11 +488,6 @@ metafile = true
 [[files]]
 file = "mods/project-red-fabrication.pw.toml"
 hash = "a8e26fa8630e66f0efaf61adc38ce77f5006638ecec49ac6047ca79e86abe100"
-metafile = true
-
-[[files]]
-file = "mods/project-red-illumination.pw.toml"
-hash = "d255c5d6bd9f0f2694b205234e47066d25c78cf1b6685bc1ea120e90649d278f"
 metafile = true
 
 [[files]]
