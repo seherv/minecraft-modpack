@@ -66,8 +66,8 @@ hash = "14f862ceab11545e0a446df8c91c95ae7434ca4975db1357ad2001b6ec321e45"
 metafile = true
 
 [[files]]
-file = "mods/cgm-neoforge-1-21-1-1-4-80-neoforge-0f148faf.pw.toml"
-hash = "262afa993077464ae5d31fd5de2bfdb6c782af23d769cb0fcf47ff2eb7418809"
+file = "mods/cgm-neoforge-1-21-1-1-4-81-neoforge-b580d2f1.pw.toml"
+hash = "da0adb01c99a1232e97ce793cfdb50102b00b8845069d490a18e11b6ebea2ad3"
 metafile = true
 
 [[files]]
@@ -123,6 +123,11 @@ metafile = true
 [[files]]
 file = "mods/cooking-for-blockheads.pw.toml"
 hash = "01da292df7176f26fece73fe7d49d2e2faa7ee25f88d4764613ddef9c77c11f7"
+metafile = true
+
+[[files]]
+file = "mods/cope-1-21-1-0-1-149-neoforge-6dad9228.pw.toml"
+hash = "5780b086e3efb9dae6a8efd5f10d70ac7b838683956e8c45e90423c26f664552"
 metafile = true
 
 [[files]]
@@ -191,18 +196,8 @@ hash = "ea9aa01bef9a96106305fb131a39311e0acd7682ed863e8814cf1cfd5403ac88"
 metafile = true
 
 [[files]]
-file = "mods/dynamic-electricity.pw.toml"
-hash = "b7ac0198853aa3502f6d60ad12a6efeafaa3b443c023ec4cf1fb9a0821df19e1"
-metafile = true
-
-[[files]]
 file = "mods/effortless-building.pw.toml"
 hash = "acca756841ee5e088eaec9474758e402247965f3adf6d7ccd612bb715aa836c9"
-metafile = true
-
-[[files]]
-file = "mods/electrodynamics.pw.toml"
-hash = "d846940c1810f7927d2b4ae364ad0aafaefbc364aed43cefe595cbf1db8a7391"
 metafile = true
 
 [[files]]
@@ -486,11 +481,6 @@ hash = "d7f360ebb9f009d6dc0b368cd8fa399bdff70c0f6ef931687b2a35137f72715d"
 metafile = true
 
 [[files]]
-file = "mods/pipez.pw.toml"
-hash = "03c2188c7c5aa4407964fd3bb20074b52eb2adf8897c3a22897cc037446450ce"
-metafile = true
-
-[[files]]
 file = "mods/project-red-core.pw.toml"
 hash = "1d7223f9d3839654c309a2b8aa5061917dbbff27ea87af961820393a1d68dd14"
 metafile = true
@@ -663,11 +653,6 @@ metafile = true
 [[files]]
 file = "mods/unu-parts-pack-mts-1-21-1-6-8-0-11a40c66.pw.toml"
 hash = "7476ca9480e1a3aa0a49cbcd463329a0b504dd254f6ad85612c29de72827df4a"
-metafile = true
-
-[[files]]
-file = "mods/voltaic.pw.toml"
-hash = "994a5a18e56284dc5a8e6856a929da9f4301180d1334cbe95b16340cd20deade"
 metafile = true
 
 [[files]]

@@ -1,8 +1,0 @@
-name = "cgm-neoforge-1.21.1-1.4.80-neoforge-0f148faf"
-filename = "cgm-neoforge-1.21.1-1.4.80-neoforge-0f148faf.jar"
-side = "both"
-
-[download]
-url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/cgm-neoforge-1.21.1-1.4.80-neoforge-0f148faf.jar"
-hash-format = "sha256"
-hash = "0f148faf0fedf6fac685fe6c1064707e905533131b99862f7c0d8c2dae49a0ce"
