@@ -126,8 +126,8 @@ hash = "01da292df7176f26fece73fe7d49d2e2faa7ee25f88d4764613ddef9c77c11f7"
 metafile = true
 
 [[files]]
-file = "mods/cope-1-21-1-0-1-150-neoforge-9d3a9b2a.pw.toml"
-hash = "341eb68168f641085114687927365584b78903968aaeb0d0ef3f72b26629d9ef"
+file = "mods/cope-1-21-1-0-1-151-neoforge-a216bff7.pw.toml"
+hash = "d31f1285c5a9b7c9b4bbd7fdbc1cbc20633932039f911c782b2df45d48ed3a92"
 metafile = true
 
 [[files]]
@@ -573,21 +573,6 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "3307dbacab947083c931e1ee9b6b9fd140179ae71704c2c3541b79b4c33c7805"
-metafile = true
-
-[[files]]
-file = "mods/sophisticated-backpacks.pw.toml"
-hash = "5a5f28fbfd2574cf35d06c8be9d81ff02596fd19c39f2844ddc99b76812b3e40"
-metafile = true
-
-[[files]]
-file = "mods/sophisticated-core.pw.toml"
-hash = "4471a72e75f8440bb676379553e053dfda5a9ac81af80bb58aff0505b9276df8"
-metafile = true
-
-[[files]]
-file = "mods/sophisticated-storage.pw.toml"
-hash = "7ec04c20be720e6ba7f082a7f5d549cff7f57fb408abf09d0d61cea36f0eeed5"
 metafile = true
 
 [[files]]
