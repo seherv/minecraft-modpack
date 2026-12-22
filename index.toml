@@ -556,8 +556,8 @@ hash = "d153139321c19e4bea1b8097aacc59a64648addeb3e4bc6b473ca2b3dff82cf1"
 metafile = true
 
 [[files]]
-file = "mods/simplelogin-1-21-1-1-2-3-neoforge-edd7a2c7.pw.toml"
-hash = "8f061e92fb7fb7895506196e1857d14f2b5961db1cf0b9c584aa7cfbcee7cb18"
+file = "mods/simplelogin-1-21-1-1-2-4-neoforge-32a85112.pw.toml"
+hash = "e03866e3edec1d0a62e6627fa65bbba8ec1352e7fd9b8f5bb63f450eb77c95e8"
 metafile = true
 
 [[files]]

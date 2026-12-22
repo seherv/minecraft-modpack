@@ -1,0 +1,8 @@
+name = "SimpleLogin-1.21.1-1.2.4-neoforge-32a85112"
+filename = "SimpleLogin-1.21.1-1.2.4-neoforge-32a85112.jar"
+side = "both"
+
+[download]
+url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/SimpleLogin-1.21.1-1.2.4-neoforge-32a85112.jar"
+hash-format = "sha256"
+hash = "32a85112368e56d72a9e173f603ffea884722b657f9fd01cb4f8066679d22ddb"
