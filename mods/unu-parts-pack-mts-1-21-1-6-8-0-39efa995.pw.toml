@@ -1,0 +1,8 @@
+name = "UNU.Parts.Pack.MTS.1.21.1-6.8.0-39efa995"
+filename = "UNU.Parts.Pack.MTS.1.21.1-6.8.0-39efa995.jar"
+side = "both"
+
+[download]
+url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/UNU.Parts.Pack.MTS.1.21.1-6.8.0-39efa995.jar"
+hash-format = "sha256"
+hash = "39efa995bef6192349cd297f64069d95386d5e01b86c23a21665fb1a1c96671f"

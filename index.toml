@@ -656,13 +656,13 @@ hash = "08aa1a2574bde997cb575648a6ff67b630b68f3783849579b8399ffb3a3829dc"
 metafile = true
 
 [[files]]
-file = "mods/unu-civilian-pack-mts-1-21-1-6-8-0-lite-1b20e335.pw.toml"
-hash = "abc23e0f3b78e287a6f803fba0a8afe3521b8d7f84f91ff52a4f83315b1513e3"
+file = "mods/unu-civilian-pack-mts-1-21-1-6-8-0-lite-822b46e8.pw.toml"
+hash = "011b254f3c24bef1c364c38b410f4f073336507250b7d9198fe5c3f5f92afb6e"
 metafile = true
 
 [[files]]
-file = "mods/unu-parts-pack-mts-1-21-1-6-8-0-ebfd95cc.pw.toml"
-hash = "ed0ccfe74b9f78a1a8db35860e4d4ecaf0f85468040dcbead4e885285fdf27e9"
+file = "mods/unu-parts-pack-mts-1-21-1-6-8-0-39efa995.pw.toml"
+hash = "477d9380d9529fbe17e7b7fb452620a1c762294b1ee15d6273ecdd7b542c6e62"
 metafile = true
 
 [[files]]
