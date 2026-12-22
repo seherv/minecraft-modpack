@@ -1,0 +1,8 @@
+name = "Immersive-Vehicles-1.21.1-25.0.0-f9045468"
+filename = "Immersive-Vehicles-1.21.1-25.0.0-f9045468.jar"
+side = "both"
+
+[download]
+url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/Immersive-Vehicles-1.21.1-25.0.0-f9045468.jar"
+hash-format = "sha256"
+hash = "f904546816f7a21fe095fe647ac215d851d8124750740a4cdaafd1ff4c468ca5"

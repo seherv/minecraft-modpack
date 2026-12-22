@@ -1,8 +1,0 @@
-name = "MTS.Official.Pack-1.21.1-V30-pruned-2b87b1be"
-filename = "MTS.Official.Pack-1.21.1-V30-pruned-2b87b1be.jar"
-side = "both"
-
-[download]
-url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/MTS.Official.Pack-1.21.1-V30-pruned-2b87b1be.jar"
-hash-format = "sha256"
-hash = "2b87b1be07d635d35652b0742b76fa969fc85ea80edf416ae0826f2b9b55ae13"
