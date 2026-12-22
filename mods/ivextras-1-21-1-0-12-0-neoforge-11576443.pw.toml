@@ -1,8 +1,0 @@
-name = "ivextras-1.21.1-0.12.0-neoforge-11576443"
-filename = "ivextras-1.21.1-0.12.0-neoforge-11576443.jar"
-side = "both"
-
-[download]
-url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/ivextras-1.21.1-0.12.0-neoforge-11576443.jar"
-hash-format = "sha256"
-hash = "115764434299d1d2305c8129f4fe28f9ea15ab23cab1f1504089101b78c5f1cd"
