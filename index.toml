@@ -661,8 +661,8 @@ hash = "011b254f3c24bef1c364c38b410f4f073336507250b7d9198fe5c3f5f92afb6e"
 metafile = true
 
 [[files]]
-file = "mods/unu-parts-pack-mts-1-21-1-6-8-0-39efa995.pw.toml"
-hash = "477d9380d9529fbe17e7b7fb452620a1c762294b1ee15d6273ecdd7b542c6e62"
+file = "mods/unu-parts-pack-mts-1-21-1-6-8-0-62d02800.pw.toml"
+hash = "133312bc19fbdc9254c3b69eb1cf2e1a55835a76dde97454cead1db17dbd3abf"
 metafile = true
 
 [[files]]
