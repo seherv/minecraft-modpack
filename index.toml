@@ -326,8 +326,8 @@ hash = "07a4d9588657fac6dc29dcff897ae484f90d1147859382053acd6d18eb662d65"
 metafile = true
 
 [[files]]
-file = "mods/ivextras-1-21-1-0-14-0-neoforge-b6d05862.pw.toml"
-hash = "3d9b2534dd3624b974940f68925bcc242010bb65c1efeb2cefe5546c3a8f0463"
+file = "mods/ivextras-1-21-1-0-15-0-neoforge-754c8a39.pw.toml"
+hash = "3cee7b7d9d7b1ffb4d79e83548d5448ea08b39ab6d143c3808a9702b32fc9deb"
 metafile = true
 
 [[files]]
