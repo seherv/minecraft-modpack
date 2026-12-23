@@ -1,0 +1,8 @@
+name = "senales-1.21.1-0.1.3-neoforge-1ee0eb6b"
+filename = "senales-1.21.1-0.1.3-neoforge-1ee0eb6b.jar"
+side = "both"
+
+[download]
+url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/senales-1.21.1-0.1.3-neoforge-1ee0eb6b.jar"
+hash-format = "sha256"
+hash = "1ee0eb6bed49f83b106729ff0afe94d8aef599f671fbc46a68df3fe602327d40"
