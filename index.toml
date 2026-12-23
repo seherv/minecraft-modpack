@@ -436,8 +436,8 @@ hash = "e5701e07da0702d87b31a37b22324c160a815d27e6eaadb580843c9a4f00a294"
 metafile = true
 
 [[files]]
-file = "mods/mtrfix-1-21-1-0-1-8-neoforge.pw.toml"
-hash = "7416f7d74b73ff1ec26a2d214e1a8801a8249d7acf2359e7458dfd50874486c7"
+file = "mods/mtrfix-1-21-1-0-1-9-neoforge-89f36d3f.pw.toml"
+hash = "e4233086cb1e982db4641a5c3544f264541a612197f743e4cbb51859efdb46e2"
 metafile = true
 
 [[files]]
@@ -546,8 +546,8 @@ hash = "98ac007465eca5728fdcfda196966022ea8ca288e631b631861b5208b9a94562"
 metafile = true
 
 [[files]]
-file = "mods/senales-1-21-1-0-1-1-neoforge-62bff5a7.pw.toml"
-hash = "ec192882e45a62b851c50ac8d5b96bf0505919117cea11d9b214c2216b3eab25"
+file = "mods/senales-1-21-1-0-1-2-neoforge-b488a5bd.pw.toml"
+hash = "b75cac717dcdc4da9095823bbfc571b244879d1b570ab074359a8762621d3b43"
 metafile = true
 
 [[files]]

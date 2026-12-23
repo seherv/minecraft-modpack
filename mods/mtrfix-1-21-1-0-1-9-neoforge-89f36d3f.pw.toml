@@ -1,0 +1,8 @@
+name = "mtrfix-1.21.1-0.1.9-neoforge-89f36d3f"
+filename = "mtrfix-1.21.1-0.1.9-neoforge-89f36d3f.jar"
+side = "both"
+
+[download]
+url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/mtrfix-1.21.1-0.1.9-neoforge-89f36d3f.jar"
+hash-format = "sha256"
+hash = "89f36d3f097ea9ba8c5a48625eb0af22801c42f6aaf3e642cd54388d8f1d82b8"
