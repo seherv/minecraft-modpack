@@ -536,8 +536,8 @@ hash = "9952e821212251d46c5536ae03d040abc1e07ce8ecafe6f817874623608974cf"
 metafile = true
 
 [[files]]
-file = "mods/senales-1-21-1-0-1-4-neoforge-ccebc9bb.pw.toml"
-hash = "992b6b152b91e4a250fd1be960bc86fe562c3f8eb372ed0e6c5995f421c47ffe"
+file = "mods/senales-1-21-1-0-1-5-neoforge-6343942f.pw.toml"
+hash = "d342eeac3da097dcdcceea9f5ab3491147bdb02361cd635649e03cf0f15eeb1b"
 metafile = true
 
 [[files]]
