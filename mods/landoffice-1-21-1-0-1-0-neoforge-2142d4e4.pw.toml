@@ -1,8 +1,0 @@
-name = "landoffice-1.21.1-0.1.0-neoforge-2142d4e4"
-filename = "landoffice-1.21.1-0.1.0-neoforge-2142d4e4.jar"
-side = "both"
-
-[download]
-url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/landoffice-1.21.1-0.1.0-neoforge-2142d4e4.jar"
-hash-format = "sha256"
-hash = "2142d4e40d32d7fabd4e3f9b6ef3898baaea18405781f02965f2d97f846825a9"

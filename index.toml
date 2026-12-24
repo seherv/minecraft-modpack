@@ -361,8 +361,8 @@ hash = "092b5edc3c6f1cdbf31b9320c5ef27c6968d2bb56697542ed897bc696d64fbc3"
 metafile = true
 
 [[files]]
-file = "mods/landoffice-1-21-1-0-1-0-neoforge-2142d4e4.pw.toml"
-hash = "9d3ded3f487974c0f2653d4754c62e1ddb571f86bffc5efaf1c2ba4afe9a5844"
+file = "mods/landoffice-1-21-1-0-1-1-neoforge-f926c93e.pw.toml"
+hash = "10874e1ffda03318b0b9912dd683880431ca11336d82c5a14930cee4d2bf2492"
 metafile = true
 
 [[files]]
@@ -576,11 +576,6 @@ hash = "e520ad446364dff7dd50896108a96140f3f5598b72003dade5b17308fa9ef2a9"
 metafile = true
 
 [[files]]
-file = "mods/spuds-shops.pw.toml"
-hash = "5da381322f532c6454a5efcb36834aa1ac6cd1c79a2096cabf27843becbb1c4e"
-metafile = true
-
-[[files]]
 file = "mods/starter-kit.pw.toml"
 hash = "25e292eee7c56c03250edb865982432008d52d1b71e4fa2768ec00bd9843f3f4"
 metafile = true
@@ -603,6 +598,11 @@ metafile = true
 [[files]]
 file = "mods/the-twilight-forest.pw.toml"
 hash = "9088f93a00bc3242f0239a7115bdcbc4480e19c6120f5396fb3af27d77abda3e"
+metafile = true
+
+[[files]]
+file = "mods/tiendas-1-21-1-0-1-0-neoforge-ec52cbd0.pw.toml"
+hash = "76d1842829e76358b7982009a06f953df024ad093919973d0840cfa6505fe33d"
 metafile = true
 
 [[files]]
