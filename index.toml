@@ -66,8 +66,8 @@ hash = "14f862ceab11545e0a446df8c91c95ae7434ca4975db1357ad2001b6ec321e45"
 metafile = true
 
 [[files]]
-file = "mods/cgm-neoforge-1-21-1-1-4-83-neoforge-4db8202e.pw.toml"
-hash = "1be12dd5e766ed83bfe22f1b13e40b920b3219593a828c426cbc8ca06fd0ee61"
+file = "mods/cgm-neoforge-1-21-1-1-4-84-neoforge-dda8631e.pw.toml"
+hash = "078354e87baad92cd76c9c7778de8463358092f7fe4c870ce7a0e71361ad7345"
 metafile = true
 
 [[files]]
@@ -361,8 +361,8 @@ hash = "092b5edc3c6f1cdbf31b9320c5ef27c6968d2bb56697542ed897bc696d64fbc3"
 metafile = true
 
 [[files]]
-file = "mods/landoffice-1-21-1-0-1-1-neoforge-f926c93e.pw.toml"
-hash = "10874e1ffda03318b0b9912dd683880431ca11336d82c5a14930cee4d2bf2492"
+file = "mods/landoffice-1-21-1-0-1-2-neoforge-43665f0c.pw.toml"
+hash = "c1ffd9621c7a06e4ce34942bd152b954b13612a5030ba1ddd783a41bf32fb7ce"
 metafile = true
 
 [[files]]
@@ -601,8 +601,8 @@ hash = "9088f93a00bc3242f0239a7115bdcbc4480e19c6120f5396fb3af27d77abda3e"
 metafile = true
 
 [[files]]
-file = "mods/tiendas-1-21-1-0-1-0-neoforge-ec52cbd0.pw.toml"
-hash = "76d1842829e76358b7982009a06f953df024ad093919973d0840cfa6505fe33d"
+file = "mods/tiendas-1-21-1-0-2-0-neoforge-7e80da29.pw.toml"
+hash = "84f92878884dabc9867a304d72ae704cb3e22ac829d1fb2d6b1ab143e4243198"
 metafile = true
 
 [[files]]
