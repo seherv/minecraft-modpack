@@ -1,8 +1,0 @@
-name = "UNU.Civilian.Pack.MTS.1.21.1-6.8.0.lite-facb6deb"
-filename = "UNU.Civilian.Pack.MTS.1.21.1-6.8.0.lite-facb6deb.jar"
-side = "both"
-
-[download]
-url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/UNU.Civilian.Pack.MTS.1.21.1-6.8.0.lite-facb6deb.jar"
-hash-format = "sha256"
-hash = "facb6deb995dab60f2558754258424573e83d86916ed65eabc9c7b9366931559"
