@@ -1,0 +1,8 @@
+name = "road-planner-1.21.1-0.3.0-neoforge-0999788b"
+filename = "road-planner-1.21.1-0.3.0-neoforge-0999788b.jar"
+side = "both"
+
+[download]
+url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/road-planner-1.21.1-0.3.0-neoforge-0999788b.jar"
+hash-format = "sha256"
+hash = "0999788b7db0f2e38c1522b6af10d1fe93c8135b22199c772ec21492486572fe"

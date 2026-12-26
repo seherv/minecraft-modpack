@@ -56,8 +56,8 @@ hash = "cc79b689faf345a5aa19ead3423726b6f87c267d686fb5807738e0cd20756679"
 metafile = true
 
 [[files]]
-file = "mods/buildtool-1-21-1-0-1-0-neoforge-ddb28dd0.pw.toml"
-hash = "d6ca88a4dcae2d6e48e3a5ffd0b762e30832634c1909d7b15305db49f4301c30"
+file = "mods/buildtool-1-21-1-0-2-0-neoforge-7560c519.pw.toml"
+hash = "802822b79ba9316986522f920fe22a8849c729d1bb8ade6bff5f00eb3d0419ce"
 metafile = true
 
 [[files]]
@@ -543,6 +543,11 @@ metafile = true
 [[files]]
 file = "mods/ring-of-return-forge.pw.toml"
 hash = "9952e821212251d46c5536ae03d040abc1e07ce8ecafe6f817874623608974cf"
+metafile = true
+
+[[files]]
+file = "mods/road-planner-1-21-1-0-3-0-neoforge-0999788b.pw.toml"
+hash = "2d04cb6db70f09b4d162e52fbc40a00f8e82f52ae36a005989ec93a8726701a7"
 metafile = true
 
 [[files]]
