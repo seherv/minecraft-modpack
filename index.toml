@@ -16,6 +16,11 @@ hash = "fb53bc6c0d543cd7e88a5faba1e3235dca6c556e0cf8c1a534bbdec581c3c2f8"
 metafile = true
 
 [[files]]
+file = "mods/alive-1-21-1-0-1-0-neoforge-3f3c48ad.pw.toml"
+hash = "fba2acbd5e022861923649589dc50ef875796bbde17d731681e7ec90904135f9"
+metafile = true
+
+[[files]]
 file = "mods/alternate-current-mc1-21-1-9-0.pw.toml"
 hash = "ffcdf31a446daaed3d66a4601a6cb67c65277861d6eacbbf58b62c446cb303fd"
 metafile = true
