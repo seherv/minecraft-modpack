@@ -56,8 +56,8 @@ hash = "cc79b689faf345a5aa19ead3423726b6f87c267d686fb5807738e0cd20756679"
 metafile = true
 
 [[files]]
-file = "mods/buildtool-1-21-1-0-1-0-neoforge-97020050.pw.toml"
-hash = "72751666b48527900e46ca0a9997066cd8046b3496cff7c75ad944e33ccf8469"
+file = "mods/buildtool-1-21-1-0-1-0-neoforge-ddb28dd0.pw.toml"
+hash = "d6ca88a4dcae2d6e48e3a5ffd0b762e30832634c1909d7b15305db49f4301c30"
 metafile = true
 
 [[files]]
