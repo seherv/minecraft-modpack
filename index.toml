@@ -616,8 +616,8 @@ hash = "9088f93a00bc3242f0239a7115bdcbc4480e19c6120f5396fb3af27d77abda3e"
 metafile = true
 
 [[files]]
-file = "mods/tiendas-1-21-1-0-2-1-neoforge-f38c7ab7.pw.toml"
-hash = "66eb5a7fa09c87af9ef6c411761503b75abbbb0525d0e4ff8659fbe9cc95d8d2"
+file = "mods/tiendas-1-21-1-0-3-0-neoforge-33ff9a02.pw.toml"
+hash = "87c15f674a11aa938eaa3094f67a8d2b6a197784d2130fce110d62c3c79eca43"
 metafile = true
 
 [[files]]
