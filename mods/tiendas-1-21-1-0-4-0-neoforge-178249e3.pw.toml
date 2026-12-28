@@ -1,0 +1,8 @@
+name = "tiendas-1.21.1-0.4.0-neoforge-178249e3"
+filename = "tiendas-1.21.1-0.4.0-neoforge-178249e3.jar"
+side = "both"
+
+[download]
+url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/tiendas-1.21.1-0.4.0-neoforge-178249e3.jar"
+hash-format = "sha256"
+hash = "178249e333df12c4d8f65233231fc7bdcafa9429cd636a561184175323278c1e"
