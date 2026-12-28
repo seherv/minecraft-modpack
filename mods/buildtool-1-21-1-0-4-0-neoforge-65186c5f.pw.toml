@@ -1,8 +1,0 @@
-name = "buildtool-1.21.1-0.4.0-neoforge-65186c5f"
-filename = "buildtool-1.21.1-0.4.0-neoforge-65186c5f.jar"
-side = "both"
-
-[download]
-url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/buildtool-1.21.1-0.4.0-neoforge-65186c5f.jar"
-hash-format = "sha256"
-hash = "65186c5fbf6c61d520078aa72df9b36c0325b7d2bbe04e62ad559ea295cb006d"
