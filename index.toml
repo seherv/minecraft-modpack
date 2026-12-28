@@ -136,8 +136,8 @@ hash = "01da292df7176f26fece73fe7d49d2e2faa7ee25f88d4764613ddef9c77c11f7"
 metafile = true
 
 [[files]]
-file = "mods/cope-1-21-1-0-1-167-neoforge-bf262778.pw.toml"
-hash = "01709edea0442134adb67e8174c699cd8604054937fd8d82e5a96787360f3f6e"
+file = "mods/cope-1-21-1-0-1-168-neoforge-5a4d4754.pw.toml"
+hash = "4670ef27e48e105acb45820995c2f6f51cc1ceafcefb50a429e04e8593363930"
 metafile = true
 
 [[files]]
