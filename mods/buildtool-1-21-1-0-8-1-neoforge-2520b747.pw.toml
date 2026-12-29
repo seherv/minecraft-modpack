@@ -1,0 +1,8 @@
+name = "buildtool-1.21.1-0.8.1-neoforge-2520b747"
+filename = "buildtool-1.21.1-0.8.1-neoforge-2520b747.jar"
+side = "both"
+
+[download]
+url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/buildtool-1.21.1-0.8.1-neoforge-2520b747.jar"
+hash-format = "sha256"
+hash = "2520b74736130dcdf3b414f3310f641458ad517b6946e32032e6235cf487377e"
