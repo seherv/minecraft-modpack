@@ -16,8 +16,8 @@ hash = "fb53bc6c0d543cd7e88a5faba1e3235dca6c556e0cf8c1a534bbdec581c3c2f8"
 metafile = true
 
 [[files]]
-file = "mods/alive-1-21-1-0-1-0-neoforge-a1117f1c.pw.toml"
-hash = "32443acedf7f57e9848cde89f03de352af9a53f393bcf0aa80afdc3037b093d9"
+file = "mods/alive-1-21-1-0-1-0-neoforge-406308a0.pw.toml"
+hash = "02dea0da6587e685a7a6ed2a7c0f0ddb05db24fe1720e05c0d79ac6720129c01"
 metafile = true
 
 [[files]]
