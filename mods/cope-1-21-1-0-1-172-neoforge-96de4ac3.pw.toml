@@ -1,0 +1,8 @@
+name = "cope-1.21.1-0.1.172-neoforge-96de4ac3"
+filename = "cope-1.21.1-0.1.172-neoforge-96de4ac3.jar"
+side = "both"
+
+[download]
+url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/cope-1.21.1-0.1.172-neoforge-96de4ac3.jar"
+hash-format = "sha256"
+hash = "96de4ac3c6d98e7eb86281af75ecf984c7dfdbb885985f2dcd10ae87bd6295ef"
