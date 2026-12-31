@@ -1,0 +1,8 @@
+name = "alive-1.21.1-0.1.0-neoforge-4923f57e"
+filename = "alive-1.21.1-0.1.0-neoforge-4923f57e.jar"
+side = "both"
+
+[download]
+url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/alive-1.21.1-0.1.0-neoforge-4923f57e.jar"
+hash-format = "sha256"
+hash = "4923f57ede8ef03de2db10782bb55318e04ca3b2563f30732c8ea1c6d0020d84"
