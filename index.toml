@@ -621,8 +621,8 @@ hash = "b84f942e4e6b8b9cfebd3a92c69388938bfba6d767e4e7d7fc029852c0696e1c"
 metafile = true
 
 [[files]]
-file = "mods/tokelauterra-1-21-1-0-1-5-neoforge-2a089538.pw.toml"
-hash = "df9439036c959ff0cb9a0dacf8fa08498970fca846ca5953db19f53c084e7bff"
+file = "mods/tokelauterra-1-21-1-0-1-6-neoforge-e6e38836.pw.toml"
+hash = "532b822a6f4492a06f20eb0409e1820f4c712297ff26ff8e6521be57f7b2e19d"
 metafile = true
 
 [[files]]

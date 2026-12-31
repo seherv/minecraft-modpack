@@ -1,8 +1,0 @@
-name = "TokelauTerra-1.21.1-0.1.5-neoforge-2a089538"
-filename = "TokelauTerra-1.21.1-0.1.5-neoforge-2a089538.jar"
-side = "both"
-
-[download]
-url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/TokelauTerra-1.21.1-0.1.5-neoforge-2a089538.jar"
-hash-format = "sha256"
-hash = "2a089538cc6a03260c45a0a9e6e8da4a2e19b480c00acf201c80eae42bd7aef6"
