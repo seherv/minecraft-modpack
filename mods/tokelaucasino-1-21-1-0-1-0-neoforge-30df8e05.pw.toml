@@ -1,0 +1,8 @@
+name = "tokelaucasino-1.21.1-0.1.0-neoforge-30df8e05"
+filename = "tokelaucasino-1.21.1-0.1.0-neoforge-30df8e05.jar"
+side = "both"
+
+[download]
+url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/tokelaucasino-1.21.1-0.1.0-neoforge-30df8e05.jar"
+hash-format = "sha256"
+hash = "30df8e054827639c7991e99ecc3851838fcd12d3f9522d5b94564dc9e6e81778"

@@ -1,0 +1,8 @@
+name = "tokelaustores-1.21.1-0.7.0-neoforge-24a9ea96"
+filename = "tokelaustores-1.21.1-0.7.0-neoforge-24a9ea96.jar"
+side = "both"
+
+[download]
+url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/tokelaustores-1.21.1-0.7.0-neoforge-24a9ea96.jar"
+hash-format = "sha256"
+hash = "24a9ea96ae584dbcb9fa4364ac8c085bd30e44f66a38afa1dd2697548f9b799d"
