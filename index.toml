@@ -96,11 +96,6 @@ hash = "55bca8c3d631e8c7801081d6d2b00c23cb59a3c17bc7c6b03032aef421ab2c6c"
 metafile = true
 
 [[files]]
-file = "mods/chunkcone-1-21-1-0-1-20-neoforge-0c316d8f.pw.toml"
-hash = "6bab809dd6b02ce16194b2d4b69a29e28a622fcf9e5717f8ae200924f7b60122"
-metafile = true
-
-[[files]]
 file = "mods/citadel-1-21-1-2-7-6-moonrisefix.pw.toml"
 hash = "c9b177dd3bc62c1ff63c50b861d240360f589fb1ae61ed403a940bfed74aa62b"
 metafile = true
@@ -331,8 +326,8 @@ hash = "07a4d9588657fac6dc29dcff897ae484f90d1147859382053acd6d18eb662d65"
 metafile = true
 
 [[files]]
-file = "mods/ivextras-1-21-1-0-16-1-neoforge-0e15501a.pw.toml"
-hash = "55fedd2434abc9ad8bff267119b80edf3c0f4c17d9b6591d56aaac8eecde937e"
+file = "mods/ivextras-1-21-1-0-17-0-neoforge-cbe2b02b.pw.toml"
+hash = "4ceb0dba740a2b5ac8cc1646427685fb843dc0579307934788e6910f65381e80"
 metafile = true
 
 [[files]]
@@ -446,13 +441,8 @@ hash = "e5701e07da0702d87b31a37b22324c160a815d27e6eaadb580843c9a4f00a294"
 metafile = true
 
 [[files]]
-file = "mods/mtrfix-1-21-1-0-1-9-neoforge-89f36d3f.pw.toml"
-hash = "e4233086cb1e982db4641a5c3544f264541a612197f743e4cbb51859efdb46e2"
-metafile = true
-
-[[files]]
-file = "mods/mtrperf-1-21-1-0-1-0-neoforge.pw.toml"
-hash = "7598e34b11fc04bc927c3e64e12561bc410c23f93d6011e4316ab5801c57a95b"
+file = "mods/mtrfix-1-21-1-0-1-10-neoforge-e6293809.pw.toml"
+hash = "cfb42622e0a000b18532f3e0bbf2c00c7730edceeb2b1b176bfcb156c8b00ae1"
 metafile = true
 
 [[files]]
