@@ -56,8 +56,8 @@ hash = "cc79b689faf345a5aa19ead3423726b6f87c267d686fb5807738e0cd20756679"
 metafile = true
 
 [[files]]
-file = "mods/buildtool-1-21-1-0-11-0-neoforge-ae0607ea.pw.toml"
-hash = "7600662e61002c0d030e1f3377a59ad7e37b5d8815faebe3aae057df90fab856"
+file = "mods/buildtool-1-21-1-0-12-0-neoforge-d55ac52e.pw.toml"
+hash = "688dbc617c247bd9995dc45af7c1fb20bf3b48bb26d654d78e4987693253c887"
 metafile = true
 
 [[files]]
@@ -131,8 +131,8 @@ hash = "01da292df7176f26fece73fe7d49d2e2faa7ee25f88d4764613ddef9c77c11f7"
 metafile = true
 
 [[files]]
-file = "mods/cope-1-21-1-0-1-181-neoforge-57418b2b.pw.toml"
-hash = "afb93d7d51a4034ccea0cae5c2bc52ed2856f2a1129e4202e85bba936f485090"
+file = "mods/cope-1-21-1-0-1-182-neoforge-2c6a9f3b.pw.toml"
+hash = "7ea7e09f771dcd8a24491724d84b2ed5fc41498a445fee2a6829c5ae86455aa3"
 metafile = true
 
 [[files]]
