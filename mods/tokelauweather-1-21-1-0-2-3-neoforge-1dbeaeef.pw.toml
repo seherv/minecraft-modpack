@@ -1,0 +1,8 @@
+name = "TokelauWeather-1.21.1-0.2.3-neoforge-1dbeaeef"
+filename = "TokelauWeather-1.21.1-0.2.3-neoforge-1dbeaeef.jar"
+side = "both"
+
+[download]
+url = "https://github.com/seherv/minecraft-modpack/releases/download/assets/TokelauWeather-1.21.1-0.2.3-neoforge-1dbeaeef.jar"
+hash-format = "sha256"
+hash = "1dbeaeefbd9f31e59381f34b0b047d153d7af0e9bdcdbfbb5175f8555373df52"

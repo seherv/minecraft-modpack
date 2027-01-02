@@ -441,8 +441,8 @@ hash = "e5701e07da0702d87b31a37b22324c160a815d27e6eaadb580843c9a4f00a294"
 metafile = true
 
 [[files]]
-file = "mods/mtrfix-1-21-1-0-1-10-neoforge-e6293809.pw.toml"
-hash = "cfb42622e0a000b18532f3e0bbf2c00c7730edceeb2b1b176bfcb156c8b00ae1"
+file = "mods/mtrfix-1-21-1-0-1-11-neoforge-e2d9feff.pw.toml"
+hash = "d2571ed667ccc4cc714008c7d36dac6f019131ac1f3a2536b48b8c07e0d2a6ae"
 metafile = true
 
 [[files]]
@@ -611,13 +611,13 @@ hash = "a024ad1e1e91c8c6d41091df02d5f4c784f409b434a3f253e70a3db3e5831e90"
 metafile = true
 
 [[files]]
-file = "mods/tokelauterra-1-21-1-0-1-8-neoforge-3e8c707d.pw.toml"
-hash = "64742c31f7f88cdba7bdfb5133fd800a012289050d548f81089f4cea8cd8c4ed"
+file = "mods/tokelauterra-1-21-1-0-1-9-neoforge-4fbbfbdf.pw.toml"
+hash = "e1f6217f07392ae83a77bc278854dd1b61326091d1ce42250c437de9c6b5e33c"
 metafile = true
 
 [[files]]
-file = "mods/tokelauweather-1-21-1-0-2-2-neoforge-b2be45ad.pw.toml"
-hash = "d62774cd7f61df0bf7f60e71f150b0342388c225c1821f25399dae7f9125550d"
+file = "mods/tokelauweather-1-21-1-0-2-3-neoforge-1dbeaeef.pw.toml"
+hash = "6a2e7e7efc6c1e009bd3ed7823747e5029debdd957527659641603bba0202224"
 metafile = true
 
 [[files]]
